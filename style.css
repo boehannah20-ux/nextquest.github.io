@@ -85,7 +85,6 @@ body {
 
 .toolbar {
   
-  position: sticky;
   
   top: 0;
   z-index: 100;
@@ -94,9 +93,6 @@ body {
   align-items: flex-end;
   max-height: 50px;
 
-  border-radius: 8px;
-
-  padding: 1.5rem;
 
   border: 2px solid var(--slate-grey);
 
