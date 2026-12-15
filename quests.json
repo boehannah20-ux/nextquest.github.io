@@ -1,6 +1,13 @@
 {
     "quests":[
         {
+            "title": "Shipyard Squatters", "uuid": "fa3b7c65-6431-4414-ad43-a751d187b921",
+            "level": "1", "type": "Cleanup", "requester": "Evie Droppadew",
+            "description": "Hiya there, we need urgent help on the waterfront in Lower Bottoms getting some squatters out of the old Dreamlight Ipsion ship. Meet me down by the Old Harborhouse in Lower Bottoms",
+            "rewards": ["10gp", "Coupon for free drink with purchase at the Darkpetal Lounge"],
+            "pfp": "default_pfp.jpg"
+        },
+        {
             "title": "Stop the thieves!", "uuid": "fa3b7c65-6431-4414-ad43-a751d187b921",
             "level": "3", "type": "investigation", "requester": "F & F Frowshief",
             "description": "We humbly request the presence of someone to investigate a spate of thefts at our store. If you find this an acceptable rate, please come to Frowshief's Fineries in Kalligsby North",
