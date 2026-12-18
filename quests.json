@@ -3,7 +3,7 @@
         {
             "title": "Shipyard Squatters", "uuid": "fa3b7c65-6431-4414-ad43-a751d187b921",
             "level": "1", "type": "Cleanup", "requester": "Evie Droppadew",
-            "description": "Hiya there, we need help urgently getting some squatters out of the old Dreamlight Ipsion ship. Meet me down by the Old Harborhouse on the Lower Bottoms waterfront",
+            "description": "Hiya there, we need help urgently getting some squatters out of the old Dreamlight Ipsion ship. Meet me down by the Old Harborhouse on the waterfront in Lower Bottoms.",
             "rewards": ["10gp", "Coupon for free drink with purchase at the Darkpetal Lounge"],
             "pfp": "evie_droppadew_pfp.png"
         },
@@ -24,7 +24,7 @@
         {
             "title": "Baker's Dozen", "uuid": "b02c726c-2854-4a07-aa27-6d0f9bc4b9fb",
             "level": "5", "type": "rescue", "requester": "Dame Thuma Durash",
-            "description": "My son Skeg took a job at that new bakery Iced Delights and now he's gone missing. I just know that that Vera has something to do with it! Come to my home on Georgius Avenue in Mount ",
+            "description": "My son Skeg took a job at that new bakery Iced Delights and now he's gone missing. I just know that that Vera has something to do with it! Come to my home on Georgius Avenue in Mount Pleasant",
             "rewards": ["50gc", "A Handwritten Commendation"],
             "pfp": "default_pfp.jpg"
         },
