@@ -8,10 +8,10 @@
             "pfp": "evie_droppadew_pfp.png"
         },
         {
-            "title": "GGz in Dorek Hill", "uuid": "71393799-1a6c-4a30-884c-df0bcbabc186",
-            "level": "2", "type": "protection", "requester": "Horrin the Shopkeep",
-            "description": "Those rascally goblins keep tagging my walls with filthy language. I need to get rid of them. Come to my shop on Mountain King's Ave in Dorek Hill",
-            "rewards": ["10gc", "Shield + 1", "Potion of Waterbreathing"],
+            "title": "GGz in Dovik Hill", "uuid": "71393799-1a6c-4a30-884c-df0bcbabc186",
+            "level": "2", "type": "protection", "requester": "Horrin the Potion Seller",
+            "description": "Those rascally GOBLINS keep TAGGING MY WALLS with filthy language and they're SCARING OFF MY CUSTOMERS. I need to get rid of them. Come to my shop on Mountain King's Ave in Dovik Hill",
+            "rewards": ["20gc", "Potion of Comprehension", "Potion of Waterbreathing", "Potion of Healing"],
             "pfp": "default_pfp.jpg"
         },
         {
