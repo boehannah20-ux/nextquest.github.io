@@ -7,16 +7,18 @@
   --scarlet-fire: hsla(10, 97%, 49%, 1);
   --midnight-violet: hsla(261, 89%, 7%, 1);
   --shadow-grey: hsla(0, 0%, 15%, .9);
-
+  --shadow-grey-darker: hsla(0, 0%, 10%, .9);
+  --shadow-grey-lighter: hsla(0, 0%, 20%, .9);
 
 }
 
-/*
 body {
 
+  background-color: var(--shadow-grey-darker);
+
 }
 
- */
+
 
 .red_hat_display {
   font-family: "Red Hat Display", sans-serif;
@@ -34,8 +36,8 @@ body {
 
   max-width: 600px;
 
-  border: 2px solid var(--slate-grey);
-  
+  border: 2px solid var(--metallic-gold);
+  background-color: var(--shadow-grey);
   box-shadow: 0 10px 20px var(--frozen-water);
   
   
