@@ -8,7 +8,7 @@
   --midnight-violet: hsla(261, 89%, 7%, 1);
   --shadow-grey: hsla(0, 0%, 15%, .9);
   --shadow-grey-darker: hsla(0, 0%, 10%, .9);
-  --shadow-grey-lighter: hsla(0, 0%, 20%, .9);
+  --shadow-grey-lighter: hsla(0, 0%, 30%, .9);
 
 }
 
@@ -29,7 +29,7 @@ body {
 
 .quest {
 
-  color: white;
+  color: antiquewhite;
   border-radius: 8px;
   padding: 1.5rem;
     
@@ -88,6 +88,7 @@ body {
 
 .toolbar {
   
+  color:antiquewhite;
   
   top: 0;
   z-index: 100;
