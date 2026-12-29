@@ -11,7 +11,7 @@
             "title": "GGz in Dovik Hill", "uuid": "71393799-1a6c-4a30-884c-df0bcbabc186",
             "level": "2", "type": "protection", "requester": "Horrin the Potion Seller",
             "description": "Those rascally GOBLINS keep TAGGING MY WALLS with filthy language and they're SCARING OFF MY CUSTOMERS. I need to get rid of them. Come to my shop on Mountain King's Ave in Dovik Hill",
-            "rewards": ["20gc", "Potion of Comprehension", "Potion of Waterbreathing", "Potion of Healing"],
+            "rewards": ["20gp", "Potion of Comprehension", "Potion of Waterbreathing", "Potion of Healing"],
             "pfp": "default_pfp.jpg"
         },
         {
@@ -22,31 +22,38 @@
             "pfp": "FrowshiefsFineries_pfp.jpg"
         },
         {
-            "title": "Baker's Dozen", "uuid": "b02c726c-2854-4a07-aa27-6d0f9bc4b9fb",
-            "level": "5", "type": "rescue", "requester": "Dame Thuma Durash",
-            "description": "My son Skeg took a job at that new bakery Iced Delights and now he's gone missing. I just know that that Vera has something to do with it! Come to my home on Georgius Avenue in Mount Pleasant",
-            "rewards": ["50gc", "A Handwritten Commendation"],
+            "title": "Out on a Limb", "uuid": "ed366228-5d71-4c5f-8daa-7929eed6c5ab",
+            "level": "3", "type": "rescue", "requester": "Vera the Cat Lady",
+            "description": "One of my cats is stuck in a tree that got up and ran away",
+            "rewards": ["35gp", "Potion of Healing", "Bag of Holding", "Cuddly Cat Plush"],
             "pfp": "default_pfp.jpg"
         },
         {
-            "title": "Save my cat please", "uuid": "ed366228-5d71-4c5f-8daa-7929eed6c5ab",
-            "level": "3", "type": "rescue", "requester": "Vera the Cat Lady",
-            "description": "One of my cats is stuck in a tree that got up and ran away",
-            "rewards": ["20gc", "Potion of Healing", "Scroll of Comprehend Languages"],
+            "title": "Lights, Camera, Action", "uuid": "cc8445a3-2a16-4915-bd68-e79f0f550f80",
+            "level": "3", "type": "rescue", "requester": "Jayne Shadowleaf",
+            "description": "Adventurers Needed! Seeking background performers for a feature film shoot. No prior acting experience required. Come to film set on location at The Temple of the Beast Lord in the Gloomwood.",
+            "rewards": ["50gp", "Swag Bag"],
+            "pfp": "default_pfp.jpg"
+        },
+        {
+            "title": "Baker's Dozen", "uuid": "b02c726c-2854-4a07-aa27-6d0f9bc4b9fb",
+            "level": "5", "type": "rescue", "requester": "Dame Thuma Durash",
+            "description": "My son Skeg took a job at that new bakery Iced Delights and now he's gone missing. I just know that that Vera has something to do with it! Come to my home on Georgius Avenue in Mount Pleasant",
+            "rewards": ["50gp", "A Handwritten Commendation"],
             "pfp": "default_pfp.jpg"
         },
         {
             "title": "Pick a flower for me", "uuid": "fda7984d-38e5-4f1c-b103-e111b59f966e",
             "level": "3", "type": "fetch", "requester": "Thaesiagnutz",
             "description": "I'm suffering from writer's block and I need to look at a beautiful flower from the Forest of Woe",
-            "rewards": ["40gc"],
+            "rewards": ["40gp"],
             "pfp": "default_pfp.jpg"
         },
         {
             "title": "Quest", "uuid": "401f6f49-e209-4687-b620-ba7ed1159c5d",
             "level": "3", "type": "rescue", "requester": "Ilthridish",
             "description": "Hey I really need some help here. My friend Chet is mad at me and I need help finding him a nice gift",
-            "rewards":["10gc", "Potion of Healing", "Potion of Healing"],
+            "rewards":["10gp", "Potion of Healing", "Potion of Healing"],
             "pfp": "default_pfp.jpg"
         }
     ]
