@@ -29,6 +29,7 @@ body {
 
 .quest {
 
+  color: white;
   border-radius: 8px;
   padding: 1.5rem;
     
@@ -48,8 +49,6 @@ body {
 
   cursor: pointer;
   overflow: hidden; /* Keeps the extra content hidden initially */
-  
-  color: white
 
   max-height: 90px; 
 
@@ -97,7 +96,7 @@ body {
   align-items: flex-end;
   max-height: 50px;
 
-  background-color: white;
+  background-color: var(--shadow-grey);
   font-family: "Red Hat Display", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
