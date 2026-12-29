@@ -37,8 +37,8 @@ body {
   max-width: 600px;
 
   border: 2px solid var(--metallic-gold);
-  background-color: var(--shadow-grey);
-  box-shadow: 0 10px 20px var(--frozen-water);
+  background-color: var(--shadow-grey-lighter);
+  box-shadow: 0 10px 20px var(--shadow-grey);
   
   
   font-family: "Red Hat Display", sans-serif;
@@ -49,6 +49,8 @@ body {
   cursor: pointer;
   overflow: hidden; /* Keeps the extra content hidden initially */
   
+  color: white
+
   max-height: 90px; 
 
   transition: max-height 0.4s ease-in-out, background-color 0.3s ease;
