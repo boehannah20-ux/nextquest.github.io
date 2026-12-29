@@ -2,7 +2,7 @@
 :root{
  
   --slate-grey: hsla(219, 8%, 53%, 1);
-  --metallic-gold: hsla(46, 51%, 56%, 1);
+  --metallic-gold: hsla(46, 51%, 56%, .9);
   --frozen-water: hsla(166, 74%, 91%, 1);
   --scarlet-fire: hsla(10, 97%, 49%, 1);
   --midnight-violet: hsla(261, 89%, 7%, 1);
