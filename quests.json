@@ -24,7 +24,7 @@
         {
             "title": "Out on a Limb", "uuid": "ed366228-5d71-4c5f-8daa-7929eed6c5ab",
             "level": "3", "type": "rescue", "requester": "Vera the Cat Lady",
-            "description": "One of my cats is stuck in a tree that got up and ran away",
+            "description": "Oh no! My precious Mr. Buttons is stuck in a tree that got up and ran away! Help me get him back!! I'm in Cobalt Park.",
             "rewards": ["35gp", "Potion of Healing", "Bag of Holding", "Cuddly Cat Plush"],
             "pfp": "default_pfp.jpg"
         },
@@ -40,7 +40,7 @@
             "level": "5", "type": "rescue", "requester": "Dame Thuma Durash",
             "description": "My son Skeg took a job at that new bakery Iced Delights and now he's gone missing. I just know that that Vera has something to do with it! Come to my home on Georgius Avenue in Mount Pleasant",
             "rewards": ["50gp", "A Handwritten Commendation"],
-            "pfp": "default_pfp.jpg"
+            "pfp": "dame_thuma_pfp.jpg"
         },
         {
             "title": "Pick a flower for me", "uuid": "fda7984d-38e5-4f1c-b103-e111b59f966e",
