@@ -19,7 +19,7 @@
             "level": "3", "type": "investigation", "requester": "F & F Frowshief",
             "description": "We humbly request the presence of someone to investigate a spate of thefts at our store. If you find this an acceptable rate, please come to Frowshief's Fineries in Kalligsby North",
             "rewards": ["35gp", "Couture Outfit"],
-            "pfp": "FrowshiefsFineries_pfp.jpg"
+            "pfp": "FrowshiefsFineries_pfp.png"
         },
         {
             "title": "Out on a Limb", "uuid": "ed366228-5d71-4c5f-8daa-7929eed6c5ab",
