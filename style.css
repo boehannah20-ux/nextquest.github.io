@@ -89,6 +89,7 @@ body {
 .toolbar {
   
   color:antiquewhite;
+  gap: 1rem;
   
   top: 0;
   z-index: 100;
@@ -97,7 +98,7 @@ body {
   align-items: flex-end;
   max-height: 50px;
 
-  background-color: var(--shadow-grey);
+  background-color: var(--shadow-grey-lighter);
   font-family: "Red Hat Display", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
