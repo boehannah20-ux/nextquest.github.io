@@ -12,7 +12,7 @@
             "level": "2", "type": "protection", "requester": "Horrin the Potion Seller",
             "description": "Those rascally GOBLINS keep TAGGING MY WALLS with filthy language and they're SCARING OFF MY CUSTOMERS. I need to get rid of them. Come to my shop on Mountain King's Ave in Dovik Hill",
             "rewards": ["20gp", "Potion of Comprehension", "Potion of Waterbreathing", "Potion of Healing"],
-            "pfp": "default_pfp.jpg"
+            "pfp": "potionseller.jpg"
         },
         {
             "title": "Hidden Gems", "uuid": "fa3b7c65-6431-4414-ad43-a751d187b921",
@@ -26,7 +26,7 @@
             "level": "3", "type": "rescue", "requester": "Vera the Cat Lady",
             "description": "Oh no! My precious Mr. Buttons is stuck in a tree that got up and ran away! Help me get him back!! I'm in Cobalt Park.",
             "rewards": ["35gp", "Potion of Healing", "Bag of Holding", "Cuddly Cat Plush"],
-            "pfp": "default_pfp.jpg"
+            "pfp": "catlady_vera.jpg"
         },
         {
             "title": "Lights, Camera, Action", "uuid": "cc8445a3-2a16-4915-bd68-e79f0f550f80",
